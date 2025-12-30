@@ -1,0 +1,23 @@
+.navbar-container {
+  background-image: linear-gradient(to right, #b0aff6, #b0aff8, #fbc7d4);
+  padding: 10px 30px 10px 30px;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  height: 15vh;
+  align-items: center;
+}
+.emoji-logo {
+  display: flex;
+}
+.emoji-logo img {
+  width: 50px;
+  height: 50px;
+  align-self: center;
+}
+.scores {
+  display: flex;
+}
+.scores p {
+  margin-right: 10px;
+}
